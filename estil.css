@@ -1,0 +1,309 @@
+
+/* =====================================
+   ESTILS GENERALS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+.contenidor {
+    width: 88%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =====================================
+   CAPÇALERA I NAVEGACIÓ
+===================================== */
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.capcalera {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #333333;
+}
+
+.logo span {
+    color: #830051;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    font-size: 14px;
+    color: #555555;
+    transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.actiu {
+    color: #830051;
+}
+
+/* =====================================
+   PRESENTACIÓ PRINCIPAL
+===================================== */
+
+.hero {
+    background: linear-gradient(120deg, #f7f5f6, #ffffff);
+    padding: 125px 0;
+}
+
+.hero-contingut {
+    max-width: 1150px;
+}
+
+.etiqueta {
+    color: #830051;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    color: #282828;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #830051;
+}
+
+.introduccio {
+    max-width: 650px;
+    color: #666666;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+/* =====================================
+   BOTONS
+===================================== */
+
+.boto {
+    display: inline-block;
+    background-color: #830051;
+    color: #ffffff;
+    padding: 14px 25px;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boto:hover {
+    background-color: #5e003a;
+    transform: translateY(-2px);
+}
+
+.boto-secundari {
+    background-color: transparent;
+    border: 1px solid #830051;
+    color: #830051;
+    margin-top: 20px;
+}
+
+.boto-secundari:hover {
+    background-color: #830051;
+    color: #ffffff;
+}
+
+/* =====================================
+   SECCIONS GENERALS
+===================================== */
+
+.seccio {
+    padding: 90px 0;
+}
+
+.seccio h2,
+.serveis h2 {
+    font-size: 34px;
+    line-height: 1.3;
+    color: #292929;
+    margin-bottom: 25px;
+    max-width: 750px;
+}
+
+.text-seccio {
+    max-width: 780px;
+    color: #666666;
+    font-size: 16px;
+}
+
+/* =====================================
+   SERVEIS
+===================================== */
+
+.serveis {
+    background-color: #f7f6f6;
+    padding: 90px 0;
+}
+
+.graella {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.servei {
+    background-color: #ffffff;
+    padding: 35px;
+    border: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.servei:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.numero {
+    color: #830051;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.servei h3 {
+    font-size: 20px;
+    margin: 15px 0 10px;
+    color: #333333;
+}
+
+.servei p {
+    color: #777777;
+    font-size: 14px;
+}
+
+/* =====================================
+   PROJECTES DESTACATS
+===================================== */
+
+.destacats {
+    background-color: #ffffff;
+}
+
+/* =====================================
+   PEU DE PÀGINA
+===================================== */
+
+footer {
+    background-color: #292929;
+    color: #ffffff;
+    padding: 28px 0;
+}
+
+.peu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.peu p {
+    font-size: 13px;
+    color: #dddddd;
+}
+
+/* =====================================
+   ADAPTACIÓ A MÒBILS I TAULETES
+===================================== */
+
+@media (max-width: 768px) {
+
+    .capcalera {
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px 0;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 85px 0;
+    }
+
+    .graella {
+        grid-template-columns: 1fr;
+    }
+
+    .seccio,
+    .serveis {
+        padding: 65px 0;
+    }
+
+    .seccio h2,
+    .serveis h2 {
+        font-size: 28px;
+    }
+
+    .peu {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .contenidor {
+        width: 92%;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
