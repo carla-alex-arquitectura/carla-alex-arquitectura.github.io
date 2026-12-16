@@ -329,3 +329,32 @@ footer {
     background-color: #c28aa9;
     border-radius: 50%;
 }
+/* PERFILS DELS MEMBRES */
+
+.perfil {
+    min-height: 310px;
+}
+
+.inicials {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f2eaf0;
+    color: #830051;
+    border-radius: 50%;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.competencies {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666666;
+}
+
+.competencies strong {
+    color: #830051;
+}
