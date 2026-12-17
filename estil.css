@@ -228,22 +228,69 @@ nav a.actiu {
    PEU DE PÀGINA
 ===================================== */
 
-footer {
-    background-color: #292929;
+.peu-pagina {
+    background-color: #242126;
     color: #ffffff;
-    padding: 28px 0;
+    margin-top: 80px;
+    padding-top: 50px;
+    width: 100%;
 }
 
-.peu {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+.peu-contingut {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding: 0 20px 40px;
+    max-width: 1150px;
+    width: 88%;
+    margin: 0 auto;
 }
 
-.peu p {
+.peu-marca h2 {
+    color: #ffffff;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.peu-marca p {
+    color: #c9c5ca;
+    line-height: 1.7;
+}
+
+.peu-enllacos h3,
+.peu-contacte h3 {
+    color: #ffffff;
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.peu-enllacos a,
+.peu-contacte a {
+    display: block;
+    color: #c9c5ca;
+    margin-bottom: 12px;
+    transition: color 0.3s;
+}
+
+.peu-enllacos a:hover,
+.peu-contacte a:hover {
+    color: #d47aad;
+}
+
+.peu-contacte p {
+    color: #c9c5ca;
+}
+
+.peu-final {
+    border-top: 1px solid #49434b;
+    text-align: center;
+    padding: 20px;
+}
+
+.peu-final p {
+    color: #aaa4ad;
     font-size: 13px;
-    color: #dddddd;
+    margin: 0;
 }
 
 /* =====================================
@@ -455,7 +502,12 @@ footer {
 
 @media (max-width: 768px) {
     .peu-contingut {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 25px;
+}
+
+.peu-marca p {
+    margin: 0 auto;
+}
 }
