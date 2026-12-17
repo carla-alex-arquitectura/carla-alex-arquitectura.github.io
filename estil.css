@@ -507,4 +507,62 @@ nav a.actiu {
         margin: 0 auto;
     }
 }
+/* TARGETES DE SERVEIS */
 
+.graella-serveis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.targeta-servei {
+    background-color: #ffffff;
+    padding: 30px 24px;
+    border: 1px solid #eae5e8;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.targeta-servei:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    border-color: #d8b8cb;
+}
+
+.icona-servei {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5eaf1;
+    color: #830051;
+    border-radius: 12px;
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+.targeta-servei h3 {
+    color: #292929;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.targeta-servei p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .graella-serveis {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .graella-serveis {
+        grid-template-columns: 1fr;
+    }
+}
