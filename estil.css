@@ -383,6 +383,41 @@ footer {
     font-size: 17px;
     margin-bottom: 10px;
 }
+/* IMATGE PRINCIPAL DE LA PÀGINA D'INICI */
+
+.hero-contingut {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-imatge {
+    flex: 1;
+}
+
+.hero-imatge img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .hero-contingut {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-imatge img {
+        height: 260px;
+    }
+}
 
 .contacte-card small {
     color: #777;
