@@ -439,3 +439,23 @@ footer {
     color: #777;
     line-height: 1.5;
 }
+.peu-final {
+    border-top: 1px solid #49434b;
+    text-align: center;
+    padding: 20px;
+}
+
+.peu-final p {
+    color: #aaa4ad;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ADAPTACIO A MOBILS */
+
+@media (max-width: 768px) {
+    .peu-contingut {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
