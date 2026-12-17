@@ -334,10 +334,6 @@ nav a.actiu {
         font-size: 28px;
     }
 
-    .peu {
-        flex-direction: column;
-        text-align: center;
-    }
 }
 
 @media (max-width: 400px) {
@@ -498,16 +494,17 @@ nav a.actiu {
     margin: 0;
 }
 
-/* ADAPTACIO A MOBILS */
+/* ADAPTACIÓ DEL PEU DE PÀGINA A MÒBILS */
 
 @media (max-width: 768px) {
     .peu-contingut {
-    grid-template-columns: 1fr;
-    text-align: center;
-    gap: 25px;
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .peu-marca p {
+        margin: 0 auto;
+    }
 }
 
-.peu-marca p {
-    margin: 0 auto;
-}
-}
