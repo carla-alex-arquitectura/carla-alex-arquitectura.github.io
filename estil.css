@@ -674,7 +674,56 @@ nav a.actiu {
     line-height: 1.9;
     margin-bottom: 30px;
 }
+/* SECCIÓ QUI SOM */
 
+.qui-som {
+    padding: 110px 0;
+    background-color: #fff;
+}
+
+.qui-som-contingut {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.qui-som-titol h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.25;
+    color: #292929;
+    max-width: 500px;
+}
+
+.qui-som-text p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.enllac-text {
+    display: inline-block;
+    color: #830051;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.enllac-text:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .qui-som-contingut {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .qui-som {
+        padding: 70px 0;
+    }
+}
 .hero .etiqueta {
     font-size: 11px;
     letter-spacing: 2.5px;
