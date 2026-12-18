@@ -82,38 +82,52 @@ nav a.actiu {
 ===================================== */
 
 .hero {
-    background: linear-gradient(120deg, #f7f5f6, #ffffff);
-    padding: 125px 0;
+    background-color: #fff;
+    padding: 90px 0;
 }
 
 .hero-contingut {
-    max-width: 1150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
 }
 
-.etiqueta {
-    color: #830051;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
+.hero-text {
+    flex: 0.9;
+}
+
+.hero-imatge {
+    flex: 1.1;
+    min-width: 0;
+}
+
+.hero-imatge img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 4px;
+    display: block;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 6vw, 65px);
+    font-size: clamp(40px, 5vw, 62px);
     line-height: 1.15;
-    color: #282828;
+    color: #292929;
     margin-bottom: 25px;
 }
 
-.hero h1 span {
-    color: #830051;
-}
+@media (max-width: 768px) {
+    .hero-contingut {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+    }
 
-.introduccio {
-    max-width: 650px;
-    color: #666666;
-    font-size: 17px;
-    margin-bottom: 35px;
+    .hero-imatge img {
+        height: 300px;
+    }
 }
 
 /* =====================================
