@@ -1134,7 +1134,201 @@ nav a.actiu {
     .propostes-interior {
         grid-template-columns: 1fr;
     }
+/* =====================================
+   MILLORA PROJECTE EXTERIOR
+===================================== */
 
+.dades-bancs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 40px 0 55px;
+}
+
+.dada-banc {
+    background-color: #f8f7f8;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.dada-banc strong {
+    display: block;
+    color: #830051;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.dada-banc span {
+    color: #777777;
+    font-size: 13px;
+}
+
+.proces-bancs {
+    margin: 35px 0 55px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.pas-banc {
+    display: flex;
+    gap: 20px;
+    background-color: #f8f7f8;
+    padding: 25px;
+}
+
+.pas-banc > span {
+    color: #830051;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.pas-banc h4 {
+    color: #292929;
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.pas-banc p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.model-banc {
+    background-color: #f8f7f8;
+    padding: 35px;
+    margin: 45px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.model-banc h3 {
+    color: #292929;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.model-banc p:not(.etiqueta) {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.boto-model {
+    display: inline-block;
+    background-color: #830051;
+    color: white;
+    padding: 15px 22px;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: background-color 0.3s;
+}
+
+.boto-model:hover {
+    background-color: #5f003b;
+}
+
+.taula-pressupost {
+    margin: 40px 0 50px;
+    background-color: #f8f7f8;
+    padding: 30px;
+}
+
+.taula-pressupost h3 {
+    color: #292929;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.taula-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.taula-pressupost table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 13px;
+}
+
+.taula-pressupost th,
+.taula-pressupost td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.taula-pressupost th {
+    color: #830051;
+    font-weight: 600;
+    background-color: #fbf9fa;
+}
+
+.taula-pressupost td {
+    color: #666666;
+}
+
+.total-pressupost {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-top: 25px;
+    margin-top: 15px;
+    border-top: 1px solid #e5dce2;
+}
+
+.total-pressupost span {
+    color: #292929;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.total-pressupost strong {
+    color: #830051;
+    font-size: 25px;
+}
+
+.nota-pressupost {
+    color: #888888;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+
+    .dades-bancs {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .proces-bancs {
+        grid-template-columns: 1fr;
+    }
+
+    .model-banc {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .taula-pressupost {
+        padding: 20px;
+    }
+
+    .total-pressupost {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
     .proposta-interior img {
         height: 280px;
     }
