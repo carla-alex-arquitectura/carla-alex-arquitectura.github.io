@@ -1454,3 +1454,98 @@ nav a.actiu {
     font-weight: 600;
     margin: 12px 0;
 }
+/* =====================================
+   CÀLCULS DE L'ESPAI INTERIOR
+===================================== */
+
+.calculs-interior {
+    background-color: #fff;
+    padding: 75px 0;
+    margin-top: 45px;
+}
+
+.calculs-interior h3 {
+    font-size: 30px;
+    color: #292929;
+    margin-bottom: 18px;
+}
+
+.intro-calculs {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.resultats-calculs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin: 35px 0;
+}
+
+.resultat-calcul {
+    position: relative;
+    background: #f8f6f8;
+    padding: 32px 28px;
+    border: 1px solid #eee6ec;
+    border-radius: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.resultat-calcul::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #830051;
+}
+
+.resultat-calcul:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(80, 30, 65, 0.10);
+}
+
+.resultat-calcul span {
+    display: block;
+    color: #830051;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.resultat-calcul h4 {
+    color: #333;
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.resultat-calcul strong {
+    display: block;
+    color: #830051;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.resultat-calcul p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .resultats-calculs {
+        grid-template-columns: 1fr;
+    }
+
+    .calculs-interior {
+        padding: 55px 0;
+    }
+}
