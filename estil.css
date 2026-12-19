@@ -1447,4 +1447,10 @@ nav a.actiu {
     }
 
 }
-
+.resultat-calcul strong {
+    display: block;
+    color: #830051;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 12px 0;
+}
