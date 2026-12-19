@@ -1164,73 +1164,159 @@ nav a.actiu {
     font-size: 13px;
 }
 
+/* =====================================
+   PROCÉS DE FOTOGRAMETRIA - DISSENY
+===================================== */
+
 .proces-bancs {
-    margin: 35px 0 55px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 22px;
+    margin: 45px 0 65px;
 }
 
 .pas-banc {
+    position: relative;
     display: flex;
-    gap: 20px;
-    background-color: #f8f7f8;
-    padding: 25px;
+    gap: 25px;
+    align-items: flex-start;
+    background-color: #ffffff;
+    padding: 35px 30px;
+    border: 1px solid #eee8ec;
+    border-left: 3px solid #830051;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.pas-banc:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(50, 20, 40, 0.08);
+    border-color: #830051;
 }
 
 .pas-banc > span {
     color: #830051;
-    font-size: 25px;
-    font-weight: normal;
+    font-size: 38px;
+    font-weight: 300;
+    line-height: 1;
+    min-width: 48px;
 }
 
 .pas-banc h4 {
     color: #292929;
-    font-size: 17px;
-    margin-bottom: 9px;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 13px;
 }
 
 .pas-banc p {
     color: #777777;
     font-size: 14px;
-    line-height: 1.8;
+    line-height: 1.9;
+    margin: 0;
 }
 
+/* ADAPTACIÓ A MÒBILS */
+
+@media (max-width: 768px) {
+    .proces-bancs {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .pas-banc {
+        padding: 28px 22px;
+    }
+
+    .pas-banc > span {
+        font-size: 32px;
+        min-width: 40px;
+    }
+}
+
+/* =====================================
+   MODEL 3D INTERACTIU - DISSENY
+===================================== */
+
 .model-banc {
-    background-color: #f8f7f8;
-    padding: 35px;
-    margin: 45px 0;
+    position: relative;
+    background-color: #292329;
+    padding: 55px 50px;
+    margin: 55px 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 25px;
+    gap: 35px;
+    overflow: hidden;
+}
+
+.model-banc::before {
+    content: "03D";
+    position: absolute;
+    right: 30px;
+    top: -45px;
+    font-size: 180px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.035);
+    pointer-events: none;
+}
+
+.model-banc .etiqueta {
+    color: #d7a9c5;
+    font-size: 11px;
+    letter-spacing: 2.5px;
 }
 
 .model-banc h3 {
-    color: #292929;
-    font-size: 23px;
-    margin: 10px 0;
+    color: #ffffff;
+    font-size: 27px;
+    margin: 13px 0;
 }
 
 .model-banc p:not(.etiqueta) {
-    color: #777777;
+    color: #d0c8ce;
     font-size: 14px;
-    line-height: 1.8;
-    max-width: 550px;
+    line-height: 1.9;
+    max-width: 540px;
 }
 
 .boto-model {
     display: inline-block;
     background-color: #830051;
-    color: white;
-    padding: 15px 22px;
+    color: #ffffff;
+    padding: 17px 25px;
     font-size: 13px;
+    font-weight: 600;
     white-space: nowrap;
-    transition: background-color 0.3s;
+    border: 1px solid #a34a7d;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+    position: relative;
+    z-index: 1;
 }
 
 .boto-model:hover {
-    background-color: #5f003b;
+    background-color: #a00063;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .model-banc {
+        padding: 38px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .model-banc h3 {
+        font-size: 23px;
+    }
+
+    .model-banc::before {
+        font-size: 120px;
+        right: 10px;
+        top: -20px;
+    }
 }
 
 .taula-pressupost {
