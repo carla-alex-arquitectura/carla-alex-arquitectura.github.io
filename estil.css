@@ -190,44 +190,70 @@ nav a.actiu {
 ===================================== */
 
 .serveis {
-    background-color: #f7f6f6;
-    padding: 90px 0;
+    background-color: #f8f7f8;
+    padding: 100px 0;
 }
 
 .graella {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-    margin-top: 40px;
+    gap: 25px;
+    margin-top: 45px;
 }
 
 .servei {
     background-color: #ffffff;
-    padding: 35px;
-    border: 1px solid #eeeeee;
-    transition: 0.3s;
+    padding: 38px 35px;
+    border: 1px solid #eee9ed;
+    border-radius: 5px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
 }
 
 .servei:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.07);
+    border-color: #d9c2d0;
 }
 
 .numero {
+    display: inline-block;
     color: #830051;
-    font-size: 14px;
-    font-weight: bold;
+    font-size: 30px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
 }
 
 .servei h3 {
-    font-size: 20px;
-    margin: 15px 0 10px;
-    color: #333333;
+    font-size: 21px;
+    font-weight: 600;
+    margin: 8px 0 13px;
+    color: #292929;
 }
 
 .servei p {
     color: #777777;
     font-size: 14px;
+    line-height: 1.9;
+}
+
+/* ADAPTACIÓ A MÒBILS */
+
+@media (max-width: 768px) {
+    .serveis {
+        padding: 70px 0;
+    }
+
+    .graella {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .servei {
+        padding: 30px 25px;
+    }
 }
 
 /* =====================================
