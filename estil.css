@@ -1164,40 +1164,37 @@ nav a.actiu {
     font-size: 13px;
 }
 
-/* =====================================
-   PROCÉS DE FOTOGRAMETRIA - DISSENY
-===================================== */
+/* PROCÉS DE FOTOGRAMETRIA */
 
 .proces-bancs {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 22px;
-    margin: 45px 0 65px;
+    margin: 35px 0 65px;
 }
 
 .pas-banc {
-    position: relative;
     display: flex;
     gap: 25px;
     align-items: flex-start;
-    background-color: #ffffff;
-    padding: 35px 30px;
+    background: #ffffff;
+    padding: 38px 32px;
     border: 1px solid #eee8ec;
-    border-left: 3px solid #830051;
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease,
-                border-color 0.3s ease;
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
 }
 
 .pas-banc:hover {
     transform: translateY(-6px);
     box-shadow: 0 15px 35px rgba(50, 20, 40, 0.08);
-    border-color: #830051;
+    border-color: #d9c2d0;
 }
 
 .pas-banc > span {
     color: #830051;
-    font-size: 38px;
+    font-size: 42px;
     font-weight: 300;
     line-height: 1;
     min-width: 48px;
@@ -1205,9 +1202,9 @@ nav a.actiu {
 
 .pas-banc h4 {
     color: #292929;
-    font-size: 18px;
+    font-size: 19px;
     font-weight: 600;
-    margin: 0 0 13px;
+    margin: 0 0 14px;
 }
 
 .pas-banc p {
@@ -1215,6 +1212,24 @@ nav a.actiu {
     font-size: 14px;
     line-height: 1.9;
     margin: 0;
+}
+
+/* ADAPTACIÓ A MÒBILS */
+
+@media (max-width: 768px) {
+    .proces-bancs {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .pas-banc {
+        padding: 30px 24px;
+    }
+
+    .pas-banc > span {
+        font-size: 34px;
+        min-width: 40px;
+    }
 }
 
 /* ADAPTACIÓ A MÒBILS */
