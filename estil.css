@@ -1549,3 +1549,75 @@ nav a.actiu {
         padding: 55px 0;
     }
 }
+/* =====================================
+   CAPÇALERA PROJECTES
+===================================== */
+
+.hero-projectes {
+    background-color: #fff;
+    padding: 85px 0;
+    overflow: hidden;
+}
+
+.hero-projectes-contingut {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 260px;
+}
+
+.hero-projectes-text {
+    position: relative;
+    z-index: 2;
+    max-width: 580px;
+}
+
+.hero-projectes-text h1 {
+    font-size: clamp(40px, 5vw, 58px);
+    color: #292929;
+    margin: 15px 0 20px;
+}
+
+.hero-projectes-text h1 span {
+    color: #830051;
+}
+
+.hero-projectes-text > p:last-child {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 460px;
+}
+
+.hero-projectes-imatge {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48%;
+    height: 300px;
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(255,255,255,0.65),
+            rgba(255,255,255,0.35)
+        ),
+        url("imatges/decoracio_projectes.png");
+    background-size: cover;
+    background-position: center;
+    filter: blur(1.5px);
+    opacity: 0.65;
+    border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+    .hero-projectes-contingut {
+        min-height: 300px;
+    }
+
+    .hero-projectes-imatge {
+        width: 75%;
+        height: 230px;
+        opacity: 0.3;
+    }
+}
