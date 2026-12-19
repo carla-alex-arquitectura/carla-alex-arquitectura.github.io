@@ -826,3 +826,76 @@ nav a.actiu {
     font-size: 11px;
     letter-spacing: 2.5px;
 }
+/* SECCIO COM TREBALLEM */
+
+.com-treballem {
+    background-color: #ffffff;
+    padding: 100px 0;
+}
+
+.com-treballem h2 {
+    font-size: 38px;
+    color: #292929;
+    margin-bottom: 20px;
+}
+
+.treball-intro {
+    max-width: 700px;
+    color: #777;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 45px;
+}
+
+.passos-treball {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.pas {
+    padding: 25px 20px;
+    border-top: 2px solid #830051;
+}
+
+.pas span {
+    display: block;
+    color: #830051;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.pas h3 {
+    color: #292929;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.pas p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ADAPTACIO A MOBILS */
+
+@media (max-width: 768px) {
+    .com-treballem {
+        padding: 70px 0;
+    }
+
+    .com-treballem h2 {
+        font-size: 30px;
+    }
+
+    .passos-treball {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .passos-treball {
+        grid-template-columns: 1fr;
+    }
+}
