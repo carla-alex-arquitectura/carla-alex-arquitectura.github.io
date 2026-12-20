@@ -1632,3 +1632,30 @@ nav a.actiu {
         opacity: 0.3;
     }
 }
+/* =====================================
+   PORTADA CONTACTE
+===================================== */
+
+.hero-contacte-imatge {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48%;
+    height: 300px;
+
+    background-image: url("imatges/portada_contacte.png");
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 5px;
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    .hero-contacte-imatge {
+        width: 75%;
+        height: 230px;
+        opacity: 0.3;
+    }
+}
